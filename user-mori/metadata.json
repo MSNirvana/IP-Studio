@@ -1,0 +1,44 @@
+{
+  "skill_name": "user-mori",
+  "ip_name": "Mori",
+  "username": "user",
+  "folder_name": "user-mori",
+  "visibility": "public",
+  "template_repo": "https://github.com/MSNirvana/lumenoid-illustrations.git",
+  "target_repo": "MSNirvana/IP-Studio",
+  "template_skill": "lumenoid-illustrations",
+  "reference_images": [
+    "uploaded-reference-1",
+    "uploaded-reference-2",
+    "uploaded-reference-3"
+  ],
+  "editable_parameters": {
+    "core_style_rules": [
+      "角色识别点必须稳定",
+      "构图简洁，适合正文配图",
+      "主体轮廓清晰，便于连续复用"
+    ],
+    "expression_rules": [
+      "表情克制，避免夸张和失真"
+    ],
+    "eye_rules": [
+      "眼部或面部识别点保持稳定，不随意切换"
+    ],
+    "action_rules": [
+      "歪头观察",
+      "短暂停步后快速跟上",
+      "双手收在身前认真倾听",
+      "轻轻举手示意",
+      "抱住小物件思考",
+      "原地小幅跳起表示认同",
+      "用身体微微前倾表达关注",
+      "转身回望确认同伴是否跟上"
+    ],
+    "color_rules": [
+      "主色数量控制在少量范围内",
+      "背景保持干净",
+      "强调色只服务识别点与重点信息",
+      "避免颜色过多导致识别混乱"
+    ]
+  }
+}
