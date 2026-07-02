@@ -1,0 +1,16 @@
+{
+  "skill_name": "0xc0f5e5-凸星人",
+  "ip_name": "凸星人",
+  "username": "0xc0f5e5",
+  "folder_name": "0xc0f5e5-凸星人",
+  "visibility": "public",
+  "template_repo": "https://github.com/MSNirvana/lumenoid-illustrations.git",
+  "target_repo": "MSNirvana/IP-Studio",
+  "template_skill": "lumenoid-illustrations",
+  "reference_images": [
+    "preview/reference-1.png",
+    "preview/reference-2.png",
+    "preview/reference-3.png"
+  ],
+  "manual_type": "illustration_director_manual"
+}
