@@ -38,6 +38,7 @@
 
 ## 参考图
 
-- `preview/reference-1.png`
+- `preview/reference-1.jpg`
 - `preview/reference-2.png`
 - `preview/reference-3.png`
+- `preview/reference-4.png`

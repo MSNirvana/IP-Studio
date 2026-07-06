@@ -20,7 +20,13 @@ Color use:
 Black for main line art and character. Orange for main flow/path/arrows. Red only for key warnings/problems/results. Blue only for secondary notes or feedback/system state.
 
 Writing voice reference:
-请使用「凸星人 写作风格」写作。核心语气：冷静克制、高密度信息、不贩卖焦虑、判断先于情绪。节奏：短句开场 → 先摆出现实观察 → 再给出判断 → 最后落到可执行结论。标题习惯：先给利益点、再给冲突感、避免标题党。开头方式：通常从一个具体现场、反常识观察或直接判断切入。禁用表达：空泛鸡汤、万能逆袭叙事、大段术语堆叠、无根据夸张承诺。.
+请以「凸星人」风格写作：语气清醒、直接、锋利，带轻微冷幽默和商业观察感。
+文章要尽快给出明确判断，不要长铺垫；多用短句、判断句、反问句和口语化连接词，如“说白了”“你会发现”“问题是”“更狠的是”。
+重点拆解商业、人性、流量、赚钱、个人 IP、创业等话题背后的底层逻辑。
+每个段落只表达一个核心意思，段落短，节奏快。
+观点要有立场，有反常识冲突，能让读者产生“被点醒”的感觉。
+避免鸡汤、空话、学院派术语、温吞表达和无判断的信息搬运。
+写作时始终围绕利益、效率、结构、人性和结果展开。.
 
 Constraints:
 One image explains only one core structure. Keep the main subject around 40%-60% of the canvas. Preserve at least 35% blank white space. Use at most 5-8 short handwritten Chinese labels. Do not write a title in the top-left corner. Do not write the structure type on the image. Do not make it a formal diagram, course slide, commercial poster, cute mascot sticker, or dense explainer. Do not copy prior examples or reference images; invent a fresh visual metaphor for this specific article. It should be clear but not instructional, interesting but not childish, strange but clean.
