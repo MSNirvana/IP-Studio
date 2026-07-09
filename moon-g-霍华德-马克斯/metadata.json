@@ -1,0 +1,14 @@
+{
+  "skill_name": "moon-g-霍华德-马克斯",
+  "ip_name": "霍华德·马克斯",
+  "username": "Moon G",
+  "folder_name": "moon-g-霍华德-马克斯",
+  "visibility": "public",
+  "template_repo": "https://github.com/MSNirvana/IP-Studio.git",
+  "target_repo": "MSNirvana/IP-Studio",
+  "template_skill": "ip-studio-director",
+  "reference_images": [
+    "preview/reference-1.png"
+  ],
+  "manual_type": "illustration_director_manual"
+}
